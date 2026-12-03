@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro | Jogo da Memória</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <main class="cartao">
+    <div class="logo">✦</div>
+    <h1>Novo Jogador</h1>
+
+    <form id="formCadastro">
+      <label class="campo">
+        <span>Nome de usuário</span>
+        <input type="text" id="usuario" placeholder="Nome de usuário" autocomplete="username">
+      </label>
+
+      <label class="campo">
+        <span>Senha</span>
+        <input type="password" id="senha" placeholder="Senha" autocomplete="new-password">
+      </label>
+
+      <label class="campo">
+        <span>Confirmar senha</span>
+        <input type="password" id="confirmarSenha" placeholder="Confirmar senha" autocomplete="new-password">
+      </label>
+
+      <button type="submit" class="botao">Cadastrar</button>
+    </form>
+
+    <p class="rodape-cartao">
+      Já tem conta? <a href="index.html">Voltar ao login</a>
+    </p>
+  </main>
+
+  <script src="js/comum.js"></script>
+  <script src="js/cadastro.js"></script>
+</body>
+</html>

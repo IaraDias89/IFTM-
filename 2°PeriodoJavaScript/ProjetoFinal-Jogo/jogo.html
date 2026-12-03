@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo | Jogo da Memória</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="pagina-jogo">
+
+  <main class="cartao cartao-largo">
+
+    <header class="topo">
+      <p class="jogador">Jogador: <strong id="nomeJogador">...</strong></p>
+      <button id="btnSair" class="botao botao-pequeno botao-cinza">Sair</button>
+    </header>
+
+    <h1>Jogo da Memória</h1>
+
+    <section class="painel">
+      <label class="campo-inline">
+        <span>Nível</span>
+        <select id="nivel">
+          <option value="facil">Fácil</option>
+          <option value="medio">Médio</option>
+          <option value="dificil">Difícil</option>
+        </select>
+      </label>
+
+      <div class="info">
+        <span>Tempo</span>
+        <strong id="tempo">00:00</strong>
+      </div>
+
+      <div class="info">
+        <span>Jogadas</span>
+        <strong id="jogadas">0</strong>
+      </div>
+
+      <div class="info">
+        <span>Pares</span>
+        <strong id="pares">0/0</strong>
+      </div>
+    </section>
+
+    <section class="controles">
+      <button id="btnPlay" class="botao botao-pequeno">▶ Play</button>
+      <button id="btnPause" class="botao botao-pequeno botao-amarelo" disabled>⏸ Pause</button>
+      <button id="btnStop" class="botao botao-pequeno botao-vermelho" disabled>⏹ Stop</button>
+    </section>
+
+    <section class="tabuleiro-area">
+      <div id="tabuleiro" class="tabuleiro"></div>
+
+      <div id="mensagemTabuleiro" class="mensagem-tabuleiro">Escolha o nível e clique em Play</div>
+    </section>
+
+  </main>
+
+  <script src="js/comum.js"></script>
+  <script src="js/jogo.js"></script>
+</body>
+</html>
