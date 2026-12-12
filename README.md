@@ -13,7 +13,6 @@ Ele reúne o que foi desenvolvido nas disciplinas de desenvolvimento web ao long
 | Pasta | Disciplina / tema | Tecnologias | README |
 |---|---|---|---|
 | [`1°PeriodoWebEstatico`](./1°PeriodoWebEstatico) | Web estática: listas de exercícios e projeto final "Universo dos Livros" | HTML, CSS | [ver](./1°PeriodoWebEstatico/README.md) |
-| [`1período/pwe`](./1período/pwe) | Atividades de PWE em pastas aninhadas (listas 04 a 15) | HTML, CSS | [ver](./1período/pwe/README.md) |
 | [`2°PeriodoJavaScript`](./2°PeriodoJavaScript) | JavaScript básico: listas de exercícios e projeto final "Jogo da Memória" | HTML, CSS, JavaScript | [ver](./2°PeriodoJavaScript/README.md) |
 | [`2PeriodoSpringBoot`](./2PeriodoSpringBoot) | Introdução ao Spring Boot: sorteio de números com Thymeleaf | Java 21, Spring Boot, Thymeleaf, Maven | [ver](./2PeriodoSpringBoot/README.md) |
 
@@ -37,10 +36,7 @@ git clone https://github.com/iaradias89/IFTM-.git
 
 ```text
 IFTM-/
-├── index.html
 ├── 1°PeriodoWebEstatico/
-├── 1período/
-│   └── pwe/
 ├── 2°PeriodoJavaScript/
 └── 2PeriodoSpringBoot/
 ```
